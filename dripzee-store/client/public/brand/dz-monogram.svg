@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="DZ Monogram">
+  <!-- Drop-in DZ Monogram SVG (no ® symbol). Replace this file with exact exported vector if desired. -->
+  <rect x="4" y="4" width="112" height="112" fill="none" stroke="#C0C0C0" stroke-width="2" />
+  <g transform="skewX(-11)">
+    <text
+      x="22"
+      y="84"
+      fill="#FFFFFF"
+      font-family="'Bebas Neue', 'Impact', 'Arial Narrow', sans-serif"
+      font-size="74"
+      font-weight="900"
+      font-style="italic"
+      letter-spacing="2"
+    >DZ</text>
+  </g>
+</svg>
